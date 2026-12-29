@@ -1,5 +1,7 @@
 # Maglev vs Monorail
 
+*This game is brought to you by Ben!*
+
 A browser racing game. Drive a three-car maglev along 3 tracks, dodge random obstacles, and beat the monorail to the finish line. Each stage lasts about one minute, and every stage is faster and harder. The game text is in Indonesian.
 
 ## How to play
